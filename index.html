@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfdf6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1308" media="(prefers-color-scheme: dark)">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Ara Putri — Data Analyst & Business Intelligence portfolio. Projects, skills, and contact.">
+
+  <!-- CSP: only 'self' + unpkg (React/htm, pinned via SRI) + GitHub API/avatar. No eval, no inline script/style. -->
+  <meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self' https://unpkg.com;
+  script-src-elem 'self' https://unpkg.com;
+  style-src 'self';
+  img-src 'self' https://avatars.githubusercontent.com https://github.com data:;
+  connect-src 'self' https://api.github.com;
+  font-src 'self';
+  media-src 'none';
+  object-src 'none';
+  frame-src 'none';
+  worker-src 'none';
+  manifest-src 'none';
+  base-uri 'none';
+  form-action 'none';
+  upgrade-insecure-requests">
+  <!-- ponytail: frame-ancestors is ignored in a meta CSP. GitHub Pages sends no custom headers;
+     move to Cloudflare Pages/Netlify _headers if you need X-Frame-Options: DENY. -->
+
+  <title></title>
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316a34a'/%3E%3Ctext x='16' y='23' font-size='18' font-family='sans-serif' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="preconnect" href="https://api.github.com" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div id="root">
+    <div class="boot" role="status" aria-live="polite">
+      <div class="boot__dot"></div>
+      <p>Loading portfolio…</p>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript">
+      <h1>Ara Putri</h1>
+      <p>This page requires JavaScript. View the profile at
+        <a href="https://github.com/adydevsecound-prog">github.com/adydevsecound-prog</a>.
+      </p>
+    </div>
+  </noscript>
+
+  <!-- Subresource Integrity pinned to exact versions. Do not change versions without recomputing the hashes. -->
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"
+    integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"
+    defer></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"
+    integrity="sha384-gTGxhz21lVGYNMcdJOyq01Edg0jhn/c22nsx0kyqP0TxaV5WVdsSH1fSDUf5YJj1" crossorigin="anonymous"
+    defer></script>
+  <script src="https://unpkg.com/htm@3.1.1/dist/htm.js"
+    integrity="sha384-iPOMe3E8jVgp/PepuDy7lJvw7L/QP97X5POfi+X1EVyDVQi8Kuv/MooNVB5OFXVN" crossorigin="anonymous"
+    defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+
+</html>
